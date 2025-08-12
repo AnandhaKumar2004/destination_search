@@ -1,0 +1,31 @@
+/* Destination item container */
+.destination-item-container {
+  background-color: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+.destination-item-container:hover {
+  transform: scale(1.03);
+}
+
+/* Destination image */
+.destination-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-right: 12px;
+}
+
+/* Destination name */
+.destination-name {
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+}

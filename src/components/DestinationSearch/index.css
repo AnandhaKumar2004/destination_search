@@ -1,0 +1,61 @@
+/* Search input container */
+.search-container {
+  display: flex;
+  align-items: center;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: 8px;
+  position: relative;
+  background-color: white;
+  justify-content: center;
+}
+
+/* Search input */
+.search {
+  flex: 1;
+  width: 100px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  padding: 8px;
+  background: transparent;
+}
+
+/* Search icon image */
+.search-icon {
+  width: 20px;
+  height: 20px;
+  margin-left: 8px;
+}
+
+/* Mobile-specific styles */
+@media (max-width: 600px) {
+  /* Adjusting the width and padding for smaller screens */
+  .search-container {
+    width: 90%; /* Ensure the search bar is responsive */
+    max-width: none; /* Remove the max-width limitation */
+    padding: 12px; /* Add more padding for better touch usability */
+  }
+
+  .search {
+    font-size: 14px; /* Adjust font size for mobile */
+    padding: 10px; /* Add padding for better mobile touch experience */
+  }
+
+  .search-icon {
+    width: 18px; /* Slightly reduce the size of the icon */
+    height: 18px;
+    margin-left: 10px; /* Increase space between input and icon */
+  }
+
+  /* Mobile header styling */
+  .head {
+    font-size: 20px; /* Make the heading slightly smaller */
+    margin-bottom: 20px;
+  }
+
+  /* Adjust the layout of the list */
+  ul {
+    padding-left: 0;
+  }
+}
